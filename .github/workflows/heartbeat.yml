@@ -2,13 +2,13 @@ name: Heartbeat
 on:
   schedule:
     - cron: '0 0 1 * *' # run at 00:00 on day-of-month 1
-  workflow_dispatch: # allows manual triggering for testing
+  workflow_dispatch: # allow manual triggering for testing
 
 jobs:
   keep-alive:
     runs-on: ubuntu-latest
     permissions:
-      contents: write # Required to push the commit
+      contents: write # required to push the commit
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
