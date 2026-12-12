@@ -1,3 +1,8 @@
+# MagicBucket
+
+[Scoop](https://github.com/ScoopInstaller/Scoop) bucket containing useful manifest(s).
+
+
 # Scoop Bucket Template
 
 <!-- Uncomment the following line after replacing placeholders -->
